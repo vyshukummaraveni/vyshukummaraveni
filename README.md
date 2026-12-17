@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I'm Vyshnavi! 👋
 
-<!--
-**vyshukummaraveni/vyshukummaraveni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 B.Tech Student | Artificial Intelligence & Machine Learning
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring software developer passionate about technology, programming, and innovation.
+
+### 💻 About Me
+- 🎓 Pursuing B.Tech in AIML
+- 🤖 Interested in Artificial Intelligence & Machine Learning
+- 🌱 Currently improving my programming skills
+- 💡 Interested in building creative projects
+- 🚀 Believe in continuous learning and growth
+
+### 🛠️ Technical Skills
+- Programming: C, Python, Java
+- Web Technologies: HTML, CSS, JavaScript
+- Interests: AI, ML, Software Development
+
+### 🎯 Goals
+- Improve my coding skills
+- Build real-world projects
+- Explore new technologies
+- Become a skilled Software Engineer
+
+### 📫 Connect With Me
+- GitHub: [vyshukummaraveni](https://github.com/vyshukummaraveni)
+
+---
+⭐ Thanks for visiting my profile!
